@@ -25,3 +25,7 @@ dependencies = [
     "sqlalchemy>=2.1.10",
     "uvicorn[standard]>=0.56.0",
 ]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
